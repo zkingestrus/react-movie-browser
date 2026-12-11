@@ -1,0 +1,113 @@
+.movieDetail {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding: 20px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.backButton {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  background-color: #2c5aa0;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.backButton:hover {
+  background-color: #1e3d6f;
+}
+
+.movieContent {
+  background-color: white;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.moviePoster {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.moviePoster img {
+  width: 200px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.movieBasicInfo {
+  flex: 1;
+  background-color: #2c5aa0;
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.movieTitle {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.country,
+.genre,
+.director,
+.actors {
+  font-size: 14px;
+  margin-bottom: 8px;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.movieDescription {
+  margin-bottom: 30px;
+}
+
+.movieDescription p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  text-align: justify;
+}
+
+.movieGallery h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.posterGrid {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.posterImage {
+  width: 120px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.posterImage:hover {
+  transform: scale(1.05);
+} 
